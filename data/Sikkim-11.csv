@@ -1,0 +1,486 @@
+state_code,state_name,district_code,district_name,sub-district_code,sub-district_name,village_code,village_name
+11,Sikkim,225,Gangtok,1553,Gangtok,261296,Barbing
+11,Sikkim,225,Gangtok,1553,Gangtok,261314,Bhusuk
+11,Sikkim,225,Gangtok,1553,Gangtok,943198,Burtuk
+11,Sikkim,225,Gangtok,1553,Gangtok,943196,Chandmari
+11,Sikkim,225,Gangtok,1553,Gangtok,261293,Chinzey
+11,Sikkim,225,Gangtok,1553,Gangtok,261286,Chuba
+11,Sikkim,225,Gangtok,1553,Gangtok,943192,Deorali
+11,Sikkim,225,Gangtok,1553,Gangtok,943191,Gangtok
+11,Sikkim,225,Gangtok,1553,Gangtok,261321,Gangtok Forest Block
+11,Sikkim,225,Gangtok,1553,Gangtok,261315,Gnathang
+11,Sikkim,225,Gangtok,1553,Gangtok,261255,Kambal
+11,Sikkim,225,Gangtok,1553,Gangtok,261318,Kyongnosla Forest Block
+11,Sikkim,225,Gangtok,1553,Gangtok,261301,Lingdok
+11,Sikkim,225,Gangtok,1553,Gangtok,943205,Lingdok
+11,Sikkim,225,Gangtok,1553,Gangtok,261299,Lingdum
+11,Sikkim,225,Gangtok,1553,Gangtok,261305,Luing
+11,Sikkim,225,Gangtok,1553,Gangtok,261290,Marchak
+11,Sikkim,225,Gangtok,1553,Gangtok,261311,Naitam
+11,Sikkim,225,Gangtok,1553,Gangtok,261289,Namin
+11,Sikkim,225,Gangtok,1553,Gangtok,261287,Namli
+11,Sikkim,225,Gangtok,1553,Gangtok,261312,Namong
+11,Sikkim,225,Gangtok,1553,Gangtok,261300,Namphong
+11,Sikkim,225,Gangtok,1553,Gangtok,943204,Namphong
+11,Sikkim,225,Gangtok,1553,Gangtok,261310,Nandok
+11,Sikkim,225,Gangtok,1553,Gangtok,261319,Nathang Forest Block
+11,Sikkim,225,Gangtok,1553,Gangtok,261302,Navey
+11,Sikkim,225,Gangtok,1553,Gangtok,943201,Navey
+11,Sikkim,225,Gangtok,1553,Gangtok,261306,Parbing
+11,Sikkim,225,Gangtok,1553,Gangtok,261304,Penlong
+11,Sikkim,225,Gangtok,1553,Gangtok,943203,Penlong
+11,Sikkim,225,Gangtok,1553,Gangtok,943190,Pioneer Reserve
+11,Sikkim,225,Gangtok,1553,Gangtok,261253,Rakdong
+11,Sikkim,225,Gangtok,1553,Gangtok,261257,Raleyhesey
+11,Sikkim,225,Gangtok,1553,Gangtok,261322,Ranipool Forest Block
+11,Sikkim,225,Gangtok,1553,Gangtok,261294,Ranka
+11,Sikkim,225,Gangtok,1553,Gangtok,261292,Rawtey Rumtek
+11,Sikkim,225,Gangtok,1553,Gangtok,261298,Rey-Brock
+11,Sikkim,225,Gangtok,1553,Gangtok,261297,Rey-Mindu
+11,Sikkim,225,Gangtok,1553,Gangtok,261307,Rongyek
+11,Sikkim,225,Gangtok,1553,Gangtok,261323,Rumtek Forest Block
+11,Sikkim,225,Gangtok,1553,Gangtok,261291,Sajong Rumtek
+11,Sikkim,225,Gangtok,1553,Gangtok,261256,Samdong
+11,Sikkim,225,Gangtok,1553,Gangtok,943200,Samdur
+11,Sikkim,225,Gangtok,1553,Gangtok,261295,Sangtong
+11,Sikkim,225,Gangtok,1553,Gangtok,261303,Shotak
+11,Sikkim,225,Gangtok,1553,Gangtok,943202,Shotak
+11,Sikkim,225,Gangtok,1553,Gangtok,943197,Sichey
+11,Sikkim,225,Gangtok,1553,Gangtok,261309,Syari
+11,Sikkim,225,Gangtok,1553,Gangtok,943199,Tadong
+11,Sikkim,225,Gangtok,1553,Gangtok,261308,Tathangchen
+11,Sikkim,225,Gangtok,1553,Gangtok,261254,Tintek
+11,Sikkim,225,Gangtok,1553,Gangtok,261288,Tumlabong
+11,Sikkim,225,Gangtok,1553,Gangtok,943194,Upper Burtuk
+11,Sikkim,225,Gangtok,1553,Gangtok,943193,Upper Sichey
+11,Sikkim,225,Gangtok,1553,Gangtok,943195,Upper Tadong
+11,Sikkim,225,Gangtok,1553,Gangtok,943206,Upper Tathangchen
+11,Sikkim,225,Gangtok,7177,Rabdang,261261,Aritar
+11,Sikkim,225,Gangtok,7177,Rabdang,261267,Beng
+11,Sikkim,225,Gangtok,7177,Rabdang,945196,Beng Khamdong
+11,Sikkim,225,Gangtok,7177,Rabdang,261275,Byang Sang
+11,Sikkim,225,Gangtok,7177,Rabdang,261259,Chadey
+11,Sikkim,225,Gangtok,7177,Rabdang,261271,Chisopani
+11,Sikkim,225,Gangtok,7177,Rabdang,261265,Dung Dung
+11,Sikkim,225,Gangtok,7177,Rabdang,261268,Khamdong
+11,Sikkim,225,Gangtok,7177,Rabdang,261262,Lingzey
+11,Sikkim,225,Gangtok,7177,Rabdang,261279,Martam
+11,Sikkim,225,Gangtok,7177,Rabdang,261274,Namgeythang
+11,Sikkim,225,Gangtok,7177,Rabdang,261278,Nazitam
+11,Sikkim,225,Gangtok,7177,Rabdang,261263,Patuk
+11,Sikkim,225,Gangtok,7177,Rabdang,261276,Phengyong
+11,Sikkim,225,Gangtok,7177,Rabdang,261273,Rabdang
+11,Sikkim,225,Gangtok,7177,Rabdang,261270,Sakyong
+11,Sikkim,225,Gangtok,7177,Rabdang,261325,Sang Forest Block
+11,Sikkim,225,Gangtok,7177,Rabdang,261260,Simik
+11,Sikkim,225,Gangtok,7177,Rabdang,261264,Singbel
+11,Sikkim,225,Gangtok,7177,Rabdang,261326,Singtam Forest Block
+11,Sikkim,225,Gangtok,7177,Rabdang,261269,Sirwani
+11,Sikkim,225,Gangtok,7177,Rabdang,261266,Thangsing
+11,Sikkim,225,Gangtok,7177,Rabdang,261277,Tirkutam
+11,Sikkim,225,Gangtok,7177,Rabdang,261272,Tshalumthang
+11,Sikkim,225,Gangtok,7177,Rabdang,261258,Tumin
+11,Sikkim,225,Gangtok,7177,Rabdang,261324,Tumin Forest Block
+11,Sikkim,228,Gyalshing,6398,Dentam,261041,Barphok
+11,Sikkim,228,Gyalshing,6398,Dentam,261030,Begha
+11,Sikkim,228,Gyalshing,6398,Dentam,261039,Bermiok
+11,Sikkim,228,Gyalshing,6398,Dentam,261040,Berthang
+11,Sikkim,228,Gyalshing,6398,Dentam,261023,Bongten
+11,Sikkim,228,Gyalshing,6398,Dentam,261042,Chingthang
+11,Sikkim,228,Gyalshing,6398,Dentam,261032,Dentam
+11,Sikkim,228,Gyalshing,6398,Dentam,261051,Dentam Forest Block
+11,Sikkim,228,Gyalshing,6398,Dentam,261026,Gyaten
+11,Sikkim,228,Gyalshing,6398,Dentam,261035,Hee
+11,Sikkim,228,Gyalshing,6398,Dentam,261036,Hee Patal
+11,Sikkim,228,Gyalshing,6398,Dentam,261027,Karmatar
+11,Sikkim,228,Gyalshing,6398,Dentam,261025,Liching
+11,Sikkim,228,Gyalshing,6398,Dentam,261029,Maneybong
+11,Sikkim,228,Gyalshing,6398,Dentam,261031,Mangmo
+11,Sikkim,228,Gyalshing,6398,Dentam,261038,Martam
+11,Sikkim,228,Gyalshing,6398,Dentam,261043,Megyong
+11,Sikkim,228,Gyalshing,6398,Dentam,261044,Meyong
+11,Sikkim,228,Gyalshing,6398,Dentam,261037,Pechrek
+11,Sikkim,228,Gyalshing,6398,Dentam,261034,Radukhandu
+11,Sikkim,228,Gyalshing,6398,Dentam,261033,Sangkhu
+11,Sikkim,228,Gyalshing,6398,Dentam,261022,Sapong
+11,Sikkim,228,Gyalshing,6398,Dentam,261028,Sopakha
+11,Sikkim,228,Gyalshing,6398,Dentam,261024,Srinagi
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261052,Bermiok Forest Block
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261003,Bhaluthang
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260999,Chumbong
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260995,Darap
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261048,Gyalshing Forest Block
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261015,Gyalsing
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261016,Kyongsa
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261019,Lingchom
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261021,Lungzik
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260998,Naku
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260994,Nambu
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261014,Omchung
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261049,Pelling Forest Block
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261020,Sardong
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260996,Sindrang
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260993,Sindrangbong
+11,Sikkim,228,Gyalshing,1549,Gyalshing,260997,Singyang
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261018,Tikjya
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261002,Unglok
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261001,Yangtey
+11,Sikkim,228,Gyalshing,1549,Gyalshing,261017,Yangthang
+11,Sikkim,228,Gyalshing,6397,Yuksom,261005,Arithang
+11,Sikkim,228,Gyalshing,6397,Yuksom,261004,Chongrang
+11,Sikkim,228,Gyalshing,6397,Yuksom,261008,Dhupidara
+11,Sikkim,228,Gyalshing,6397,Yuksom,260980,Dubdi
+11,Sikkim,228,Gyalshing,6397,Yuksom,261011,Gangyap
+11,Sikkim,228,Gyalshing,6397,Yuksom,260982,Gerethang
+11,Sikkim,228,Gyalshing,6397,Yuksom,261046,Khechepery Forest Block
+11,Sikkim,228,Gyalshing,6397,Yuksom,260985,Khechodpalri
+11,Sikkim,228,Gyalshing,6397,Yuksom,261006,Kongri
+11,Sikkim,228,Gyalshing,6397,Yuksom,261007,Labdang
+11,Sikkim,228,Gyalshing,6397,Yuksom,260983,Labing
+11,Sikkim,228,Gyalshing,6397,Yuksom,261012,Lasso
+11,Sikkim,228,Gyalshing,6397,Yuksom,261010,Mangnam
+11,Sikkim,228,Gyalshing,6397,Yuksom,260988,Melli
+11,Sikkim,228,Gyalshing,6397,Yuksom,260989,Melli-Aching
+11,Sikkim,228,Gyalshing,6397,Yuksom,260990,Melli-Singlitam
+11,Sikkim,228,Gyalshing,6397,Yuksom,261009,Narkhola
+11,Sikkim,228,Gyalshing,6397,Yuksom,261013,Tashiding
+11,Sikkim,228,Gyalshing,6397,Yuksom,261047,Tashiding Forest Block
+11,Sikkim,228,Gyalshing,6397,Yuksom,260986,Thingling-I
+11,Sikkim,228,Gyalshing,6397,Yuksom,260987,Thingling-Ii
+11,Sikkim,228,Gyalshing,6397,Yuksom,260991,Timbrong
+11,Sikkim,228,Gyalshing,6397,Yuksom,260992,Topung
+11,Sikkim,228,Gyalshing,6397,Yuksom,260984,Tsozo
+11,Sikkim,228,Gyalshing,6397,Yuksom,261045,Yoksam Forest Block
+11,Sikkim,228,Gyalshing,6397,Yuksom,260981,Yuksom
+11,Sikkim,226,Mangan,1547,Chungthang,260927,Chungthang
+11,Sikkim,226,Mangan,1547,Chungthang,260933,Chungthang Forest Block
+11,Sikkim,226,Mangan,1547,Chungthang,260925,Lachen
+11,Sikkim,226,Mangan,1547,Chungthang,260930,Lachen Forest Block
+11,Sikkim,226,Mangan,1547,Chungthang,260926,Lachung
+11,Sikkim,226,Mangan,1547,Chungthang,260932,Lachung Forest Block
+11,Sikkim,226,Mangan,1547,Chungthang,260934,Naga-Namgor
+11,Sikkim,226,Mangan,1547,Chungthang,935337,Shipgyer Forest Block
+11,Sikkim,226,Mangan,1547,Chungthang,260928,Shipyer
+11,Sikkim,226,Mangan,1547,Chungthang,260931,Thanggu Forest Block
+11,Sikkim,226,Mangan,1547,Chungthang,260929,Toong
+11,Sikkim,226,Mangan,1547,Chungthang,260974,Upper Dzongu Forest Block
+11,Sikkim,226,Mangan,6402,Dzongu,260951,Barfok
+11,Sikkim,226,Mangan,6402,Dzongu,260949,Gnon Sandong
+11,Sikkim,226,Mangan,6402,Dzongu,260948,Gor Taryang
+11,Sikkim,226,Mangan,6402,Dzongu,260950,Hee Gyathang
+11,Sikkim,226,Mangan,6402,Dzongu,260942,Lingdem
+11,Sikkim,226,Mangan,6402,Dzongu,260952,Lingdong
+11,Sikkim,226,Mangan,6402,Dzongu,260941,Lingthem
+11,Sikkim,226,Mangan,6402,Dzongu,260944,Lingzya
+11,Sikkim,226,Mangan,6402,Dzongu,260975,Lower Dzongu Forest Block
+11,Sikkim,226,Mangan,6402,Dzongu,260946,Lum
+11,Sikkim,226,Mangan,6402,Dzongu,260945,Pentong
+11,Sikkim,226,Mangan,6402,Dzongu,943213,Salim Pakyal
+11,Sikkim,226,Mangan,6402,Dzongu,260940,Salimpakyel
+11,Sikkim,226,Mangan,6402,Dzongu,260947,Sangtok Sagyong
+11,Sikkim,226,Mangan,6402,Dzongu,260943,Tingbong
+11,Sikkim,226,Mangan,6402,Dzongu,945854,Upper Dzongu Forest Block
+11,Sikkim,226,Mangan,6401,Kabi,260967,Chawang
+11,Sikkim,226,Mangan,6401,Kabi,260972,Kabi
+11,Sikkim,226,Mangan,6401,Kabi,260979,Kabi Forest Block
+11,Sikkim,226,Mangan,6401,Kabi,260971,Labi
+11,Sikkim,226,Mangan,6401,Kabi,260969,Men-Rongong
+11,Sikkim,226,Mangan,6401,Kabi,261320,Pangthang Forest Block
+11,Sikkim,226,Mangan,6401,Kabi,260970,Pani Phensong
+11,Sikkim,226,Mangan,6401,Kabi,260968,Phamtam
+11,Sikkim,226,Mangan,6401,Kabi,260966,Phodong
+11,Sikkim,226,Mangan,6401,Kabi,260978,Phodong Forest Block
+11,Sikkim,226,Mangan,6401,Kabi,260964,Rongong
+11,Sikkim,226,Mangan,6401,Kabi,260973,Tingda
+11,Sikkim,226,Mangan,6401,Kabi,260965,Tumlong
+11,Sikkim,226,Mangan,1548,Mangan,260938,Kazor
+11,Sikkim,226,Mangan,1548,Mangan,260959,Lower Mangshila
+11,Sikkim,226,Mangan,1548,Mangan,260977,Mangan Forest Block
+11,Sikkim,226,Mangan,1548,Mangan,260935,Meyong
+11,Sikkim,226,Mangan,1548,Mangan,260976,Naga Forest Block
+11,Sikkim,226,Mangan,1548,Mangan,260960,Namok
+11,Sikkim,226,Mangan,1548,Mangan,260956,Nampatam
+11,Sikkim,226,Mangan,1548,Mangan,260937,Pakshep
+11,Sikkim,226,Mangan,1548,Mangan,260963,Ramthang
+11,Sikkim,226,Mangan,1548,Mangan,260955,Ringhim
+11,Sikkim,226,Mangan,1548,Mangan,260939,Sentam
+11,Sikkim,226,Mangan,1548,Mangan,260936,Singchit
+11,Sikkim,226,Mangan,1548,Mangan,260954,Singhik
+11,Sikkim,226,Mangan,1548,Mangan,260961,Swayam
+11,Sikkim,226,Mangan,1548,Mangan,260962,Tanek
+11,Sikkim,226,Mangan,1548,Mangan,260957,Tingchim
+11,Sikkim,226,Mangan,1548,Mangan,260958,Upper Mangshila
+11,Sikkim,226,Mangan,1548,Mangan,260953,Zimchung
+11,Sikkim,227,Namchi,6399,Jorethang,261120,Chisopani
+11,Sikkim,227,Namchi,6399,Jorethang,261117,Denchung
+11,Sikkim,227,Namchi,6399,Jorethang,261122,Dhargaon
+11,Sikkim,227,Namchi,6399,Jorethang,261123,Dorop
+11,Sikkim,227,Namchi,6399,Jorethang,943214,Jorethang Bazar
+11,Sikkim,227,Namchi,6399,Jorethang,261199,Jorethang Forest Block
+11,Sikkim,227,Namchi,6399,Jorethang,261146,Kamaray
+11,Sikkim,227,Namchi,6399,Jorethang,261133,Kartikey
+11,Sikkim,227,Namchi,6399,Jorethang,261150,Kerbari
+11,Sikkim,227,Namchi,6399,Jorethang,261145,Lungchuk
+11,Sikkim,227,Namchi,6399,Jorethang,945211,Malli Bazar
+11,Sikkim,227,Namchi,6399,Jorethang,261151,Melli
+11,Sikkim,227,Namchi,6399,Jorethang,261200,Melli Forest Block
+11,Sikkim,227,Namchi,6399,Jorethang,261152,Mellidara
+11,Sikkim,227,Namchi,6399,Jorethang,261153,Paiyong
+11,Sikkim,227,Namchi,6399,Jorethang,261147,Panchgharey
+11,Sikkim,227,Namchi,6399,Jorethang,261118,Poklok
+11,Sikkim,227,Namchi,6399,Jorethang,261149,Ramabung
+11,Sikkim,227,Namchi,6399,Jorethang,261121,Salghari
+11,Sikkim,227,Namchi,6399,Jorethang,261127,Sangbung
+11,Sikkim,227,Namchi,6399,Jorethang,261134,Sumbuk
+11,Sikkim,227,Namchi,6399,Jorethang,261135,Suntaley
+11,Sikkim,227,Namchi,6399,Jorethang,261119,Tinik
+11,Sikkim,227,Namchi,6399,Jorethang,261148,Turuk
+11,Sikkim,227,Namchi,1551,Namchi,261181,Aifaltar
+11,Sikkim,227,Namchi,1551,Namchi,261128,Assangthan
+11,Sikkim,227,Namchi,1551,Namchi,261246,Ben
+11,Sikkim,227,Namchi,1551,Namchi,261140,Boomtar
+11,Sikkim,227,Namchi,1551,Namchi,261139,Bul
+11,Sikkim,227,Namchi,1551,Namchi,261108,Chemchey
+11,Sikkim,227,Namchi,1551,Namchi,261106,Chumlok
+11,Sikkim,227,Namchi,1551,Namchi,261109,Damthang
+11,Sikkim,227,Namchi,1551,Namchi,261247,Deu
+11,Sikkim,227,Namchi,1551,Namchi,261187,Doring
+11,Sikkim,227,Namchi,1551,Namchi,261180,Gangchung
+11,Sikkim,227,Namchi,1551,Namchi,261124,Goom
+11,Sikkim,227,Namchi,1551,Namchi,943215,Gumpa Ghurpisey
+11,Sikkim,227,Namchi,1551,Namchi,261110,Jaubari
+11,Sikkim,227,Namchi,1551,Namchi,261115,Kamrang
+11,Sikkim,227,Namchi,1551,Namchi,261132,Kitam
+11,Sikkim,227,Namchi,1551,Namchi,261129,Kopchey
+11,Sikkim,227,Namchi,1551,Namchi,261198,Majhitar Forest Block
+11,Sikkim,227,Namchi,1551,Namchi,261112,Mamley
+11,Sikkim,227,Namchi,1551,Namchi,261202,Mamring Forest Block
+11,Sikkim,227,Namchi,1551,Namchi,261144,Maniram
+11,Sikkim,227,Namchi,1551,Namchi,261131,Manpur
+11,Sikkim,227,Namchi,1551,Namchi,261130,Mikkhola
+11,Sikkim,227,Namchi,1551,Namchi,943216,Namchi Bazar
+11,Sikkim,227,Namchi,1551,Namchi,261197,Namchi Forest Block
+11,Sikkim,227,Namchi,1551,Namchi,261189,Namphing
+11,Sikkim,227,Namchi,1551,Namchi,261245,Namprik
+11,Sikkim,227,Namchi,1551,Namchi,261201,Namthang Forest Block
+11,Sikkim,227,Namchi,1551,Namchi,261105,Omchu
+11,Sikkim,227,Namchi,1551,Namchi,261113,Pabong
+11,Sikkim,227,Namchi,1551,Namchi,945210,Pabung
+11,Sikkim,227,Namchi,1551,Namchi,261186,Pabung (Gangchung)
+11,Sikkim,227,Namchi,1551,Namchi,261114,Pakjer
+11,Sikkim,227,Namchi,1551,Namchi,261137,Palum
+11,Sikkim,227,Namchi,1551,Namchi,261143,Phalidara
+11,Sikkim,227,Namchi,1551,Namchi,261157,Rabitar
+11,Sikkim,227,Namchi,1551,Namchi,261188,Rashep
+11,Sikkim,227,Namchi,1551,Namchi,261136,Rong
+11,Sikkim,227,Namchi,1551,Namchi,261156,Sadam
+11,Sikkim,227,Namchi,1551,Namchi,261142,Salleybong
+11,Sikkim,227,Namchi,1551,Namchi,261223,Sanghanath
+11,Sikkim,227,Namchi,1551,Namchi,261126,Shyampani
+11,Sikkim,227,Namchi,1551,Namchi,261138,Singtam
+11,Sikkim,227,Namchi,1551,Namchi,261141,Singthang
+11,Sikkim,227,Namchi,1551,Namchi,261125,Sorok
+11,Sikkim,227,Namchi,1551,Namchi,261155,Sukrabarey
+11,Sikkim,227,Namchi,1551,Namchi,261154,Suntaley
+11,Sikkim,227,Namchi,1551,Namchi,261185,Tanak
+11,Sikkim,227,Namchi,1551,Namchi,261184,Tarku
+11,Sikkim,227,Namchi,1551,Namchi,261183,Temi
+11,Sikkim,227,Namchi,1551,Namchi,261196,Temi Forest Block
+11,Sikkim,227,Namchi,1551,Namchi,261111,Tingrithang
+11,Sikkim,227,Namchi,1551,Namchi,261116,Tinzir
+11,Sikkim,227,Namchi,1551,Namchi,261178,Tokal
+11,Sikkim,227,Namchi,1551,Namchi,261107,Wak
+11,Sikkim,227,Namchi,7542,Namthang,261176,Bermiok
+11,Sikkim,227,Namchi,7542,Namthang,261160,Bikmat
+11,Sikkim,227,Namchi,7542,Namthang,261175,Burul
+11,Sikkim,227,Namchi,7542,Namthang,261171,Chuba
+11,Sikkim,227,Namchi,7542,Namthang,261194,Donok
+11,Sikkim,227,Namchi,7542,Namthang,261168,Kabrey
+11,Sikkim,227,Namchi,7542,Namthang,261169,Karek
+11,Sikkim,227,Namchi,7542,Namthang,261163,Kateng Bokrong
+11,Sikkim,227,Namchi,7542,Namthang,261192,Khanamtek
+11,Sikkim,227,Namchi,7542,Namthang,261195,Mamring
+11,Sikkim,227,Namchi,7542,Namthang,261167,Maneydara
+11,Sikkim,227,Namchi,7542,Namthang,261166,Nagi
+11,Sikkim,227,Namchi,7542,Namthang,261165,Nalam-Kolpong
+11,Sikkim,227,Namchi,7542,Namthang,261174,Nijarmeng
+11,Sikkim,227,Namchi,7542,Namthang,261164,Paleytam
+11,Sikkim,227,Namchi,7542,Namthang,261193,Pamphok
+11,Sikkim,227,Namchi,7542,Namthang,261162,Passi
+11,Sikkim,227,Namchi,7542,Namthang,261172,Perbing
+11,Sikkim,227,Namchi,7542,Namthang,261170,Phong
+11,Sikkim,227,Namchi,7542,Namthang,261158,Rabikhola
+11,Sikkim,227,Namchi,7542,Namthang,261173,Ramang
+11,Sikkim,227,Namchi,7542,Namthang,261161,Rateypani
+11,Sikkim,227,Namchi,7542,Namthang,261159,Tangzi
+11,Sikkim,227,Namchi,7542,Namthang,261177,Thangsing
+11,Sikkim,227,Namchi,7542,Namthang,261179,Tokdey
+11,Sikkim,227,Namchi,7542,Namthang,261190,Tshalamthang
+11,Sikkim,227,Namchi,7542,Namthang,261191,Turung
+11,Sikkim,227,Namchi,1552,Ravangla,261214,Bakhim
+11,Sikkim,227,Namchi,1552,Ravangla,261213,Barfung
+11,Sikkim,227,Namchi,1552,Ravangla,261205,Borong
+11,Sikkim,227,Namchi,1552,Ravangla,261216,Dalep
+11,Sikkim,227,Namchi,1552,Ravangla,261211,Deythang
+11,Sikkim,227,Namchi,1552,Ravangla,261219,Hingdam
+11,Sikkim,227,Namchi,1552,Ravangla,261212,Jarrong
+11,Sikkim,227,Namchi,1552,Ravangla,261215,Kewzing
+11,Sikkim,227,Namchi,1552,Ravangla,261252,Kewzing Forest Block
+11,Sikkim,227,Namchi,1552,Ravangla,261220,Lamaten
+11,Sikkim,227,Namchi,1552,Ravangla,261218,Legship
+11,Sikkim,227,Namchi,1552,Ravangla,261050,Legship Forest Block
+11,Sikkim,227,Namchi,1552,Ravangla,261208,Lingding
+11,Sikkim,227,Namchi,1552,Ravangla,261217,Lingzo
+11,Sikkim,227,Namchi,1552,Ravangla,261221,Mangbrue
+11,Sikkim,227,Namchi,1552,Ravangla,261207,Namlung
+11,Sikkim,227,Namchi,1552,Ravangla,953971,New Sada
+11,Sikkim,227,Namchi,1552,Ravangla,261204,Phamtam
+11,Sikkim,227,Namchi,1552,Ravangla,261206,Polok
+11,Sikkim,227,Namchi,1552,Ravangla,261227,Rabong
+11,Sikkim,227,Namchi,1552,Ravangla,931588,Rabong Bazar
+11,Sikkim,227,Namchi,1552,Ravangla,261251,Rabong Forest Block
+11,Sikkim,227,Namchi,1552,Ravangla,261250,Ralang Forest Block
+11,Sikkim,227,Namchi,1552,Ravangla,261209,Ralong
+11,Sikkim,227,Namchi,1552,Ravangla,261225,Rayong
+11,Sikkim,227,Namchi,1552,Ravangla,261203,Sada
+11,Sikkim,227,Namchi,1552,Ravangla,953972,Sanghanath
+11,Sikkim,227,Namchi,1552,Ravangla,261226,Sangmo
+11,Sikkim,227,Namchi,1552,Ravangla,261222,Tingmo
+11,Sikkim,227,Namchi,1552,Ravangla,261224,Tinkitam
+11,Sikkim,227,Namchi,6400,Yangang,261241,Gagyong
+11,Sikkim,227,Namchi,6400,Yangang,261232,Kau
+11,Sikkim,227,Namchi,6400,Yangang,261235,Kolthang
+11,Sikkim,227,Namchi,6400,Yangang,261229,Lingi
+11,Sikkim,227,Namchi,6400,Yangang,261233,Lingmo
+11,Sikkim,227,Namchi,6400,Yangang,261248,Lingmo Forest Block
+11,Sikkim,227,Namchi,6400,Yangang,261230,Lower Paiyong
+11,Sikkim,227,Namchi,6400,Yangang,261237,Mangzing
+11,Sikkim,227,Namchi,6400,Yangang,261240,Namphok
+11,Sikkim,227,Namchi,6400,Yangang,261238,Niyabrum
+11,Sikkim,227,Namchi,6400,Yangang,261234,Pepthang
+11,Sikkim,227,Namchi,6400,Yangang,261242,Rangang
+11,Sikkim,227,Namchi,6400,Yangang,261244,Satam
+11,Sikkim,227,Namchi,6400,Yangang,261228,Sokpay
+11,Sikkim,227,Namchi,6400,Yangang,261239,Sripatam
+11,Sikkim,227,Namchi,6400,Yangang,261236,Tokday
+11,Sikkim,227,Namchi,6400,Yangang,261231,Upper Paiyong
+11,Sikkim,227,Namchi,6400,Yangang,261243,Yangang
+11,Sikkim,227,Namchi,6400,Yangang,261249,Yanggang Forest Block
+11,Sikkim,741,Pakyong,1554,Pakyong,261330,Aho
+11,Sikkim,741,Pakyong,1554,Pakyong,261344,Amba
+11,Sikkim,741,Pakyong,1554,Pakyong,943208,Arithang
+11,Sikkim,741,Pakyong,1554,Pakyong,261316,Assam
+11,Sikkim,741,Pakyong,1554,Pakyong,261354,Assam Lingzey Forest Block
+11,Sikkim,741,Pakyong,1554,Pakyong,261346,Bering
+11,Sikkim,741,Pakyong,1554,Pakyong,261339,Chalamthang
+11,Sikkim,741,Pakyong,1554,Pakyong,261331,Changey-Santi
+11,Sikkim,741,Pakyong,1554,Pakyong,261328,Chota Singtam
+11,Sikkim,741,Pakyong,1554,Pakyong,261352,Chuchenpheri
+11,Sikkim,741,Pakyong,1554,Pakyong,261337,Dikling
+11,Sikkim,741,Pakyong,1554,Pakyong,261340,Dikling-Pacheykhani
+11,Sikkim,741,Pakyong,1554,Pakyong,261338,Kartok
+11,Sikkim,741,Pakyong,1554,Pakyong,261353,Latuk
+11,Sikkim,741,Pakyong,1554,Pakyong,261317,Lingzey
+11,Sikkim,741,Pakyong,1554,Pakyong,261347,Linkey
+11,Sikkim,741,Pakyong,1554,Pakyong,261341,Lossing
+11,Sikkim,741,Pakyong,1554,Pakyong,261351,Machong
+11,Sikkim,741,Pakyong,1554,Pakyong,261333,Namcheybong
+11,Sikkim,741,Pakyong,1554,Pakyong,261332,Pachey
+11,Sikkim,741,Pakyong,1554,Pakyong,261342,Pacheykhani
+11,Sikkim,741,Pakyong,1554,Pakyong,935336,Pakyong Bazar
+11,Sikkim,741,Pakyong,1554,Pakyong,261355,Pakyong Forest Block
+11,Sikkim,741,Pakyong,1554,Pakyong,261349,Parakha
+11,Sikkim,741,Pakyong,1554,Pakyong,261356,Pathing Forest Block
+11,Sikkim,741,Pakyong,1554,Pakyong,261350,Riwa
+11,Sikkim,741,Pakyong,1554,Pakyong,261345,Tarethang
+11,Sikkim,741,Pakyong,1554,Pakyong,261343,Taza
+11,Sikkim,741,Pakyong,1554,Pakyong,261348,Thekabong
+11,Sikkim,741,Pakyong,1554,Pakyong,261329,Yangtam
+11,Sikkim,741,Pakyong,6396,Rangpo,261284,Central Pandam
+11,Sikkim,741,Pakyong,6396,Rangpo,261336,East Pendam
+11,Sikkim,741,Pakyong,6396,Rangpo,261335,Kamarey Bhasmey
+11,Sikkim,741,Pakyong,6396,Rangpo,261282,Lingchey
+11,Sikkim,741,Pakyong,6396,Rangpo,261280,Mangthang
+11,Sikkim,741,Pakyong,6396,Rangpo,943209,Nagar Panchayat
+11,Sikkim,741,Pakyong,6396,Rangpo,261334,Pachak
+11,Sikkim,741,Pakyong,6396,Rangpo,943211,Rangpo
+11,Sikkim,741,Pakyong,6396,Rangpo,261327,Rangpo Forest Block
+11,Sikkim,741,Pakyong,6396,Rangpo,261285,Sajong
+11,Sikkim,741,Pakyong,6396,Rangpo,943210,Singtam
+11,Sikkim,741,Pakyong,6396,Rangpo,261281,Sumin
+11,Sikkim,741,Pakyong,6396,Rangpo,261283,West Pandam
+11,Sikkim,741,Pakyong,1555,Rongli,261372,Aritar
+11,Sikkim,741,Pakyong,1555,Rongli,261366,Changeylakha
+11,Sikkim,741,Pakyong,1555,Rongli,261367,Chujachen
+11,Sikkim,741,Pakyong,1555,Rongli,261368,Dalapchand
+11,Sikkim,741,Pakyong,1555,Rongli,261358,Lamaten
+11,Sikkim,741,Pakyong,1555,Rongli,261359,Lingtam
+11,Sikkim,741,Pakyong,1555,Rongli,261370,Mulukey
+11,Sikkim,741,Pakyong,1555,Rongli,261364,North Regu
+11,Sikkim,741,Pakyong,1555,Rongli,261360,Phadamchen
+11,Sikkim,741,Pakyong,1555,Rongli,261373,Phademchen Forest Block
+11,Sikkim,741,Pakyong,1555,Rongli,261361,Premlakha
+11,Sikkim,741,Pakyong,1555,Rongli,261376,Rhenock
+11,Sikkim,741,Pakyong,1555,Rongli,905115,Rhenock Bazar
+11,Sikkim,741,Pakyong,1555,Rongli,261375,Rhenock Forest Block
+11,Sikkim,741,Pakyong,1555,Rongli,261357,Rolep
+11,Sikkim,741,Pakyong,1555,Rongli,931536,Rongli Bazar
+11,Sikkim,741,Pakyong,1555,Rongli,261374,Rongli Forest Block
+11,Sikkim,741,Pakyong,1555,Rongli,261362,Singaneybas
+11,Sikkim,741,Pakyong,1555,Rongli,261365,South Regu
+11,Sikkim,741,Pakyong,1555,Rongli,261363,Subaneydara
+11,Sikkim,741,Pakyong,1555,Rongli,261369,Sudunglakha
+11,Sikkim,741,Pakyong,1555,Rongli,261371,Tarpin
+11,Sikkim,742,Soreng,7178,Mangalbarey,261060,Bara Samdong
+11,Sikkim,742,Soreng,7178,Mangalbarey,261058,Boom
+11,Sikkim,742,Soreng,7178,Mangalbarey,261065,Chuchen
+11,Sikkim,742,Soreng,7178,Mangalbarey,261062,Deythang
+11,Sikkim,742,Soreng,7178,Mangalbarey,261057,Hathidung
+11,Sikkim,742,Soreng,7178,Mangalbarey,261056,Jeel
+11,Sikkim,742,Soreng,7178,Mangalbarey,261068,Kamling
+11,Sikkim,742,Soreng,7178,Mangalbarey,261069,Mabong
+11,Sikkim,742,Soreng,7178,Mangalbarey,261063,Pareng-Gaon
+11,Sikkim,742,Soreng,7178,Mangalbarey,261059,Reshi
+11,Sikkim,742,Soreng,7178,Mangalbarey,261054,Rinchenpong
+11,Sikkim,742,Soreng,7178,Mangalbarey,261055,Sangadorji
+11,Sikkim,742,Soreng,7178,Mangalbarey,261070,Segeng
+11,Sikkim,742,Soreng,7178,Mangalbarey,261061,Sribadam
+11,Sikkim,742,Soreng,7178,Mangalbarey,261103,Sribadam Forest Block
+11,Sikkim,742,Soreng,7178,Mangalbarey,261067,Suldung
+11,Sikkim,742,Soreng,7178,Mangalbarey,261053,Tadong
+11,Sikkim,742,Soreng,7178,Mangalbarey,261064,Takothang
+11,Sikkim,742,Soreng,7178,Mangalbarey,261066,Tinzerbung
+11,Sikkim,742,Soreng,1550,Soreng,261075,Arubotey
+11,Sikkim,742,Soreng,1550,Soreng,261082,Bhareng
+11,Sikkim,742,Soreng,1550,Soreng,261079,Burikhop
+11,Sikkim,742,Soreng,1550,Soreng,261080,Burikhop (Rumbuk)
+11,Sikkim,742,Soreng,1550,Soreng,261097,Chakung
+11,Sikkim,742,Soreng,1550,Soreng,261076,Chota Samdong
+11,Sikkim,742,Soreng,1550,Soreng,261098,Chumbong
+11,Sikkim,742,Soreng,1550,Soreng,261090,Dhallan(Daramdin)
+11,Sikkim,742,Soreng,1550,Soreng,904425,Dodak
+11,Sikkim,742,Soreng,1550,Soreng,261072,Gelling
+11,Sikkim,742,Soreng,1550,Soreng,261100,Hilley Forest Block
+11,Sikkim,742,Soreng,1550,Soreng,261078,Karthok
+11,Sikkim,742,Soreng,1550,Soreng,261074,Khanisherbong
+11,Sikkim,742,Soreng,1550,Soreng,261089,Lower Fambong
+11,Sikkim,742,Soreng,1550,Soreng,261088,Lungchok
+11,Sikkim,742,Soreng,1550,Soreng,261095,Malbasey
+11,Sikkim,742,Soreng,1550,Soreng,261096,Mendo-Gaon
+11,Sikkim,742,Soreng,1550,Soreng,261104,Nayabazar Forest Block
+11,Sikkim,742,Soreng,1550,Soreng,261084,Okhrey
+11,Sikkim,742,Soreng,1550,Soreng,261083,Ribdi
+11,Sikkim,742,Soreng,1550,Soreng,261081,Rumbuk
+11,Sikkim,742,Soreng,1550,Soreng,261087,Salandang
+11,Sikkim,742,Soreng,1550,Soreng,261071,Samsing
+11,Sikkim,742,Soreng,1550,Soreng,261086,Siktam
+11,Sikkim,742,Soreng,1550,Soreng,261077,Singling
+11,Sikkim,742,Soreng,1550,Soreng,261101,Sombaria Forest Block
+11,Sikkim,742,Soreng,1550,Soreng,261094,Soreng
+11,Sikkim,742,Soreng,1550,Soreng,261102,Soreng Forest Block
+11,Sikkim,742,Soreng,1550,Soreng,261073,Suntaley
+11,Sikkim,742,Soreng,1550,Soreng,261093,Tharpu
+11,Sikkim,742,Soreng,1550,Soreng,261085,Tikpur
+11,Sikkim,742,Soreng,1550,Soreng,261092,Timburbong
+11,Sikkim,742,Soreng,1550,Soreng,261091,Upper Fambong
+11,Sikkim,742,Soreng,1550,Soreng,261099,Zoom
