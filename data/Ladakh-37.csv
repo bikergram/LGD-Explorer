@@ -1,0 +1,249 @@
+state_code,state_name,district_code,district_name,sub-district_code,sub-district_name,village_code,village_name
+37,Ladakh,6,Kargil,6191,Drass,1007,Batokol
+37,Ladakh,6,Kargil,6191,Drass,1000,Bhimbat
+37,Ladakh,6,Kargil,6191,Drass,998,Chowkiyal
+37,Ladakh,6,Kargil,6191,Drass,1001,Gindiyal
+37,Ladakh,6,Kargil,6191,Drass,1003,Goshan
+37,Ladakh,6,Kargil,6191,Drass,1012,Haripora
+37,Ladakh,6,Kargil,6191,Drass,1004,Holiyal
+37,Ladakh,6,Kargil,6191,Drass,1013,Jasgound
+37,Ladakh,6,Kargil,6191,Drass,978,Kharboo
+37,Ladakh,6,Kargil,6191,Drass,1009,Matayeen
+37,Ladakh,6,Kargil,6191,Drass,1002,Muradbagh
+37,Ladakh,6,Kargil,6191,Drass,1006,Mushkoo
+37,Ladakh,6,Kargil,6191,Drass,1008,Pandrass
+37,Ladakh,6,Kargil,6191,Drass,1005,Rambirpur (Drass)
+37,Ladakh,6,Kargil,6191,Drass,996,Shimsha
+37,Ladakh,6,Kargil,6191,Drass,997,Thasgam
+37,Ladakh,6,Kargil,6191,Drass,999,Throungos
+37,Ladakh,6,Kargil,6191,Drass,1010,Trongion
+37,Ladakh,6,Kargil,6191,Drass,1011,Youlboo
+37,Ladakh,6,Kargil,13,Kargil,969,Akchamal
+37,Ladakh,6,Kargil,13,Kargil,967,Apatee
+37,Ladakh,6,Kargil,13,Kargil,970,Barchey
+37,Ladakh,6,Kargil,13,Kargil,1014,Batambis
+37,Ladakh,6,Kargil,13,Kargil,994,Choskore
+37,Ladakh,6,Kargil,13,Kargil,962,Chulichan
+37,Ladakh,6,Kargil,13,Kargil,979,Chuliskamboo
+37,Ladakh,6,Kargil,13,Kargil,964,Darchiks
+37,Ladakh,6,Kargil,13,Kargil,975,Drelong (Latoo)
+37,Ladakh,6,Kargil,13,Kargil,965,Garkone
+37,Ladakh,6,Kargil,13,Kargil,974,Hardass
+37,Ladakh,6,Kargil,13,Kargil,977,Kaksar
+37,Ladakh,6,Kargil,13,Kargil,976,Karkit
+37,Ladakh,6,Kargil,13,Kargil,966,Lalung
+37,Ladakh,6,Kargil,13,Kargil,995,Minjee
+37,Ladakh,6,Kargil,13,Kargil,980,Pashkum
+37,Ladakh,6,Kargil,13,Kargil,972,Poyen
+37,Ladakh,6,Kargil,13,Kargil,1027,Safi
+37,Ladakh,6,Kargil,13,Kargil,973,Shilikchey
+37,Ladakh,6,Kargil,13,Kargil,963,Silmoo
+37,Ladakh,6,Kargil,13,Kargil,971,Tumail
+37,Ladakh,6,Kargil,13,Kargil,968,Yourbaltak
+37,Ladakh,6,Kargil,14,Sankoo,1043,Barsoo
+37,Ladakh,6,Kargil,14,Sankoo,1044,Bartoo
+37,Ladakh,6,Kargil,14,Sankoo,1034,Faroona
+37,Ladakh,6,Kargil,14,Sankoo,1033,Gound Mangalpore
+37,Ladakh,6,Kargil,14,Sankoo,1046,Itcho
+37,Ladakh,6,Kargil,14,Sankoo,1030,Kanoor
+37,Ladakh,6,Kargil,14,Sankoo,1042,Karchey Khar
+37,Ladakh,6,Kargil,14,Sankoo,1041,Karpokhar
+37,Ladakh,6,Kargil,14,Sankoo,1047,Khandi
+37,Ladakh,6,Kargil,14,Sankoo,1035,Lankarchey
+37,Ladakh,6,Kargil,14,Sankoo,1037,Nagmakusar
+37,Ladakh,6,Kargil,14,Sankoo,1029,Saliskote
+37,Ladakh,6,Kargil,14,Sankoo,1039,Sangrah
+37,Ladakh,6,Kargil,14,Sankoo,1045,Shargandi
+37,Ladakh,6,Kargil,14,Sankoo,1040,Stakpa
+37,Ladakh,6,Kargil,14,Sankoo,1031,Tambis
+37,Ladakh,6,Kargil,14,Sankoo,1038,Thangdumbur
+37,Ladakh,6,Kargil,14,Sankoo,1032,Thasgam Thuina
+37,Ladakh,6,Kargil,14,Sankoo,1028,Trespone
+37,Ladakh,6,Kargil,14,Sankoo,1036,Umba
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,1025,Bodhkharboo
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,986,Chiktan
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,987,Hagnis
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,1026,Haniskote
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,1022,Kukshow
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,983,Lamsoo Sandoo
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,1023,Samrah
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,985,Sanjak
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,988,Shakar
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,1024,Stakchey
+37,Ladakh,6,Kargil,6192,Shakar Chiktan,984,Youkma Kharboo
+37,Ladakh,6,Kargil,7305,Shergole,991,Darket
+37,Ladakh,6,Kargil,7305,Shergole,1018,Karamba
+37,Ladakh,6,Kargil,7305,Shergole,982,Karit
+37,Ladakh,6,Kargil,7305,Shergole,1017,Khachey
+37,Ladakh,6,Kargil,7305,Shergole,981,Kukstay
+37,Ladakh,6,Kargil,7305,Shergole,990,Lochum
+37,Ladakh,6,Kargil,7305,Shergole,1020,Mulbekh
+37,Ladakh,6,Kargil,7305,Shergole,992,Numunchey
+37,Ladakh,6,Kargil,7305,Shergole,1015,Phoo
+37,Ladakh,6,Kargil,7305,Shergole,1019,Shergole
+37,Ladakh,6,Kargil,7305,Shergole,993,Skamboo
+37,Ladakh,6,Kargil,7305,Shergole,989,Tacha
+37,Ladakh,6,Kargil,7305,Shergole,1016,Tingdoo
+37,Ladakh,6,Kargil,7305,Shergole,1021,Wakha
+37,Ladakh,6,Kargil,7306,Taisuru,1059,Achambore
+37,Ladakh,6,Kargil,7306,Taisuru,1056,Choskore
+37,Ladakh,6,Kargil,7306,Taisuru,1048,Gailing
+37,Ladakh,6,Kargil,7306,Taisuru,1052,Kargee
+37,Ladakh,6,Kargil,7306,Taisuru,1050,Khawos
+37,Ladakh,6,Kargil,7306,Taisuru,1061,Khochik
+37,Ladakh,6,Kargil,7306,Taisuru,1054,Namsuru
+37,Ladakh,6,Kargil,7306,Taisuru,1055,Panikhar
+37,Ladakh,6,Kargil,7306,Taisuru,1062,Parkachik
+37,Ladakh,6,Kargil,7306,Taisuru,1053,Printee
+37,Ladakh,6,Kargil,7306,Taisuru,1049,Purtikchey
+37,Ladakh,6,Kargil,7306,Taisuru,1063,Rangdom
+37,Ladakh,6,Kargil,7306,Taisuru,1058,Taisuru
+37,Ladakh,6,Kargil,7306,Taisuru,1060,Tangole
+37,Ladakh,6,Kargil,7306,Taisuru,1057,Thulus Pursa
+37,Ladakh,6,Kargil,7306,Taisuru,1051,Youljok
+37,Ladakh,6,Kargil,15,Zanskar,1065,Abran
+37,Ladakh,6,Kargil,15,Zanskar,1064,Aksho
+37,Ladakh,6,Kargil,15,Zanskar,1069,Ating
+37,Ladakh,6,Kargil,15,Zanskar,1085,Chah
+37,Ladakh,6,Kargil,15,Zanskar,1066,Hemiling
+37,Ladakh,6,Kargil,15,Zanskar,1086,Icher
+37,Ladakh,6,Kargil,15,Zanskar,1088,Kargyak
+37,Ladakh,6,Kargil,15,Zanskar,1079,Karsha
+37,Ladakh,6,Kargil,15,Zanskar,1078,Langmi Riging
+37,Ladakh,6,Kargil,15,Zanskar,1075,Padum
+37,Ladakh,6,Kargil,15,Zanskar,1068,Phay
+37,Ladakh,6,Kargil,15,Zanskar,1082,Pipcha
+37,Ladakh,6,Kargil,15,Zanskar,1067,Ramilskyagam
+37,Ladakh,6,Kargil,15,Zanskar,1070,Rantaksha
+37,Ladakh,6,Kargil,15,Zanskar,1084,Raru Money
+37,Ladakh,6,Kargil,15,Zanskar,1077,Rukruk
+37,Ladakh,6,Kargil,15,Zanskar,1074,Salapi Gyapak
+37,Ladakh,6,Kargil,15,Zanskar,1073,Sani
+37,Ladakh,6,Kargil,15,Zanskar,1083,Shunshday
+37,Ladakh,6,Kargil,15,Zanskar,1072,Techakhasar
+37,Ladakh,6,Kargil,15,Zanskar,1087,Testa
+37,Ladakh,6,Kargil,15,Zanskar,1081,Thungday Khumi
+37,Ladakh,6,Kargil,15,Zanskar,1071,Tungri
+37,Ladakh,6,Kargil,15,Zanskar,1076,Uptipipiting
+37,Ladakh,6,Kargil,15,Zanskar,1080,Zangla
+37,Ladakh,9,Leh Ladakh,7231,Diskit,915,Bogdang
+37,Ladakh,9,Leh Ladakh,7231,Diskit,914,Chulungkha
+37,Ladakh,9,Leh Ladakh,7231,Diskit,936,Digger
+37,Ladakh,9,Leh Ladakh,7231,Diskit,929,Diskit
+37,Ladakh,9,Leh Ladakh,7231,Diskit,928,Hunder
+37,Ladakh,9,Leh Ladakh,7231,Diskit,927,Hunder Dok
+37,Ladakh,9,Leh Ladakh,7231,Diskit,920,Hunderi
+37,Ladakh,9,Leh Ladakh,7231,Diskit,934,Khalsar
+37,Ladakh,9,Leh Ladakh,7231,Diskit,935,Khardong
+37,Ladakh,9,Leh Ladakh,7231,Diskit,937,Khema Khungru
+37,Ladakh,9,Leh Ladakh,7231,Diskit,924,Largyab
+37,Ladakh,9,Leh Ladakh,7231,Diskit,926,Partapur
+37,Ladakh,9,Leh Ladakh,7231,Diskit,925,Skampuk
+37,Ladakh,9,Leh Ladakh,7231,Diskit,923,Skuru
+37,Ladakh,9,Leh Ladakh,7231,Diskit,938,Tangyar
+37,Ladakh,9,Leh Ladakh,7231,Diskit,922,Terchey
+37,Ladakh,9,Leh Ladakh,7231,Diskit,911,Thang
+37,Ladakh,9,Leh Ladakh,7231,Diskit,945367,Turtuk Farol
+37,Ladakh,9,Leh Ladakh,7231,Diskit,913,Turtuk Yul
+37,Ladakh,9,Leh Ladakh,7231,Diskit,912,Tyakshi
+37,Ladakh,9,Leh Ladakh,7231,Diskit,921,Udmaru
+37,Ladakh,9,Leh Ladakh,7231,Diskit,916,Waris Fastan
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,908,Chushul
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,873,Durbuk
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,907,Kargyam
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,876,Man Pangong
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,945371,Phulaks
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,875,Shachukul
+37,Ladakh,9,Leh Ladakh,7158,Durbuk,874,Tangtse
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,939,Dah
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,944,Damkhar
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,900013,Dipling
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,960,Fotoksar
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,955,Giramangu
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,940,Hanoo
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,958,Kanji
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,948,Khaltse
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,957,Lamayouro
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,945,Leido
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,959,Lingshet
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,951,Nurla
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,947,Skinlingyong
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,943,Skur Buchan
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,946,Takmachik
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,956,Tarhipti
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,941,Temisgam
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,942,Tia
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,954,Wanla
+37,Ladakh,9,Leh Ladakh,12,Khaltsi,961,Youl Chung
+37,Ladakh,9,Leh Ladakh,7159,Kharu,880,Changa
+37,Ladakh,9,Leh Ladakh,7159,Kharu,871,Chemrey
+37,Ladakh,9,Leh Ladakh,7159,Kharu,894,Gia
+37,Ladakh,9,Leh Ladakh,7159,Kharu,892,Hamis
+37,Ladakh,9,Leh Ladakh,7159,Kharu,881,Igoo
+37,Ladakh,9,Leh Ladakh,7159,Kharu,869,Kharoo
+37,Ladakh,9,Leh Ladakh,7159,Kharu,870,Langokor
+37,Ladakh,9,Leh Ladakh,7159,Kharu,893,Matselang
+37,Ladakh,9,Leh Ladakh,7159,Kharu,889,Meroo
+37,Ladakh,9,Leh Ladakh,7159,Kharu,877,Phuktse
+37,Ladakh,9,Leh Ladakh,7159,Kharu,872,Sakti
+37,Ladakh,9,Leh Ladakh,7159,Kharu,891,Shang
+37,Ladakh,9,Leh Ladakh,7159,Kharu,878,Shara
+37,Ladakh,9,Leh Ladakh,7159,Kharu,882,Sharnose
+37,Ladakh,9,Leh Ladakh,7159,Kharu,890,Upshi
+37,Ladakh,9,Leh Ladakh,10,Leh,851,Basgo
+37,Ladakh,9,Leh Ladakh,10,Leh,864,Chiling Sumda
+37,Ladakh,9,Leh Ladakh,10,Leh,910,Choglamsar (Ct)
+37,Ladakh,9,Leh Ladakh,10,Leh,867,Chuchot Gongma
+37,Ladakh,9,Leh Ladakh,10,Leh,866,Chuchot Shama
+37,Ladakh,9,Leh Ladakh,10,Leh,863,Chuchot Yokma
+37,Ladakh,9,Leh Ladakh,10,Leh,855,Fiang
+37,Ladakh,9,Leh Ladakh,10,Leh,945368,Gompa Gangless
+37,Ladakh,9,Leh Ladakh,10,Leh,945372,Leh Khas
+37,Ladakh,9,Leh Ladakh,10,Leh,868,Matho
+37,Ladakh,9,Leh Ladakh,10,Leh,857,Nang
+37,Ladakh,9,Leh Ladakh,10,Leh,849,Ney
+37,Ladakh,9,Leh Ladakh,10,Leh,852,Nimoo
+37,Ladakh,9,Leh Ladakh,10,Leh,854,Phey
+37,Ladakh,9,Leh Ladakh,10,Leh,860,Rambir Por
+37,Ladakh,9,Leh Ladakh,10,Leh,861,Rumbak
+37,Ladakh,9,Leh Ladakh,10,Leh,856,Saboo
+37,Ladakh,9,Leh Ladakh,10,Leh,945369,Sankar Yourtung
+37,Ladakh,9,Leh Ladakh,10,Leh,858,Shey
+37,Ladakh,9,Leh Ladakh,10,Leh,945370,Skara
+37,Ladakh,9,Leh Ladakh,10,Leh,865,Sku Markha
+37,Ladakh,9,Leh Ladakh,10,Leh,909,Spituk (Ct)
+37,Ladakh,9,Leh Ladakh,10,Leh,879,Stakna
+37,Ladakh,9,Leh Ladakh,10,Leh,862,Stok
+37,Ladakh,9,Leh Ladakh,10,Leh,853,Taru
+37,Ladakh,9,Leh Ladakh,10,Leh,859,Thiksey
+37,Ladakh,9,Leh Ladakh,10,Leh,850,Umla
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,903,Anlay
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,900,Chumathang
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,900016,Chumoor
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,906,Demjok
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,887,Hemya
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,899,Karzok
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,896,Kerey
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,895,Kharnak
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,885,Kumgyam
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,904,Kuyul
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,883,Liktse
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,902,Mood
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,901,Nyoma
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,898,Samad Rakchan
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,897,Skitmang
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,888,Tarchit
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,886,Teri
+37,Ladakh,9,Leh Ladakh,7162,Nyoma,884,Tukla
+37,Ladakh,9,Leh Ladakh,7160,Saspol,953,Alchi
+37,Ladakh,9,Leh Ladakh,7160,Saspol,950,Hemishok Pachan
+37,Ladakh,9,Leh Ladakh,7160,Saspol,848,Likir
+37,Ladakh,9,Leh Ladakh,7160,Saspol,949,Saspochey
+37,Ladakh,9,Leh Ladakh,7160,Saspol,952,Suspol
+37,Ladakh,9,Leh Ladakh,11,Sumoor,930,Chamshan Charasa
+37,Ladakh,9,Leh Ladakh,11,Sumoor,917,Khemi
+37,Ladakh,9,Leh Ladakh,11,Sumoor,919,Kubed
+37,Ladakh,9,Leh Ladakh,11,Sumoor,933,Lakjung
+37,Ladakh,9,Leh Ladakh,11,Sumoor,918,Panamik
+37,Ladakh,9,Leh Ladakh,11,Sumoor,932,Sumoor
+37,Ladakh,9,Leh Ladakh,11,Sumoor,931,Tiger

@@ -1,0 +1,329 @@
+{
+ "referenceDate": "12 October 2026",
+ "source": "Ministry of Panchayati Raj – Local Government Directory (LGD), distributed through Dataful",
+ "sourceFile": "35 State/UT CSV files (split copy of the source dataset)",
+ "sourceSha256": "bae7bf57efc505b621945ae40e2f7c428d8871adfc596e9f815be3427df74038",
+ "totals": {
+  "states": 35,
+  "districts": 781,
+  "subDistricts": 7081,
+  "records": 677673
+ },
+ "states": [
+  {
+   "code": "35",
+   "name": "Andaman And Nicobar Islands",
+   "file": "Andaman-And-Nicobar-Islands-35.csv",
+   "records": 559,
+   "districts": 3,
+   "subDistricts": 9,
+   "sha256": "74c60c2f143d3b743a566da03eecb125aaf7a3259ccf63ae93739ba1e5544ddc"
+  },
+  {
+   "code": "28",
+   "name": "Andhra Pradesh",
+   "file": "Andhra-Pradesh-28.csv",
+   "records": 17957,
+   "districts": 28,
+   "subDistricts": 688,
+   "sha256": "e70c45af32d5acb3e8438d77fc6c1b8f71caeadf49ce9c3a49c854280682b53d"
+  },
+  {
+   "code": "12",
+   "name": "Arunachal Pradesh",
+   "file": "Arunachal-Pradesh-12.csv",
+   "records": 5491,
+   "districts": 27,
+   "subDistricts": 209,
+   "sha256": "092c34e79a49cf6569c403a419935866e436de31084d548af2f07b54b8a25735"
+  },
+  {
+   "code": "18",
+   "name": "Assam",
+   "file": "Assam-18.csv",
+   "records": 29373,
+   "districts": 35,
+   "subDistricts": 161,
+   "sha256": "e37c55ffa1df5847531004f1f8ab674b8d5371d9cdfb9d54a7e40f1e932cf3e1"
+  },
+  {
+   "code": "10",
+   "name": "Bihar",
+   "file": "Bihar-10.csv",
+   "records": 48927,
+   "districts": 38,
+   "subDistricts": 537,
+   "sha256": "54885507a305859f63a63c818529a792ab80b699d34e2f0cf23c2810e98bd573"
+  },
+  {
+   "code": "22",
+   "name": "Chhattisgarh",
+   "file": "Chhattisgarh-22.csv",
+   "records": 20650,
+   "districts": 33,
+   "subDistricts": 252,
+   "sha256": "1400b9603f0483cb01dd4c844b0aeea39b4d50a237fe003e5c0bf2a9c29558b0"
+  },
+  {
+   "code": "7",
+   "name": "Delhi",
+   "file": "Delhi-7.csv",
+   "records": 353,
+   "districts": 13,
+   "subDistricts": 37,
+   "sha256": "07661c8751cf0605835d3f5cc0a2ef234656e439c18549af87fc1a606ab37b40"
+  },
+  {
+   "code": "30",
+   "name": "Goa",
+   "file": "Goa-30.csv",
+   "records": 429,
+   "districts": 3,
+   "subDistricts": 12,
+   "sha256": "02defb54510c1ca3dea37ff902033fab2cc27cde94e06c8517370d0672f0f9f2"
+  },
+  {
+   "code": "24",
+   "name": "Gujarat",
+   "file": "Gujarat-24.csv",
+   "records": 19199,
+   "districts": 34,
+   "subDistricts": 300,
+   "sha256": "604183a6af8d12d01ad3c6ded97d753e462b89b98782917910f90f170bf0fe69"
+  },
+  {
+   "code": "6",
+   "name": "Haryana",
+   "file": "Haryana-6.csv",
+   "records": 7090,
+   "districts": 23,
+   "subDistricts": 143,
+   "sha256": "dc4d97df99cff2cb5536786e5887d519a47dc61aa917fe0c0ee1c628265dcf45"
+  },
+  {
+   "code": "2",
+   "name": "Himachal Pradesh",
+   "file": "Himachal-Pradesh-2.csv",
+   "records": 21595,
+   "districts": 12,
+   "subDistricts": 193,
+   "sha256": "77491abe312eabaab9176ab015f5671ace8173f81c17a8d1c50fccbc45a592dd"
+  },
+  {
+   "code": "1",
+   "name": "Jammu And Kashmir",
+   "file": "Jammu-And-Kashmir-1.csv",
+   "records": 6857,
+   "districts": 20,
+   "subDistricts": 208,
+   "sha256": "3f6bff8d9e6029df6c7806b225efe4f727e25701e08e9872c38727ae879f9fb2"
+  },
+  {
+   "code": "20",
+   "name": "Jharkhand",
+   "file": "Jharkhand-20.csv",
+   "records": 32737,
+   "districts": 24,
+   "subDistricts": 263,
+   "sha256": "b6dee4270b255ba0e7e692fe207cc2095cdd30d6b030a15bd2ae4cd9d698e532"
+  },
+  {
+   "code": "29",
+   "name": "Karnataka",
+   "file": "Karnataka-29.csv",
+   "records": 30775,
+   "districts": 31,
+   "subDistricts": 240,
+   "sha256": "5e01d52defae4e2628411503dcfd2b47497404c7b59617076d13ad5c3a365dc9"
+  },
+  {
+   "code": "32",
+   "name": "Kerala",
+   "file": "Kerala-32.csv",
+   "records": 1666,
+   "districts": 14,
+   "subDistricts": 78,
+   "sha256": "83148b7c70946aef058248ea44471de61984b787c8e0113e192b0401dbced2a2"
+  },
+  {
+   "code": "37",
+   "name": "Ladakh",
+   "file": "Ladakh-37.csv",
+   "records": 248,
+   "districts": 2,
+   "subDistricts": 15,
+   "sha256": "9be87d040b894a73d05e1e601f5a002dacc1acda7860017bedc09d5fedba0fe8"
+  },
+  {
+   "code": "31",
+   "name": "Lakshadweep",
+   "file": "Lakshadweep-31.csv",
+   "records": 27,
+   "districts": 1,
+   "subDistricts": 10,
+   "sha256": "35288da32f007a9fad7a65628330e01b2b60af3bc413f73983bb7dbabe7d9553"
+  },
+  {
+   "code": "23",
+   "name": "Madhya Pradesh",
+   "file": "Madhya-Pradesh-23.csv",
+   "records": 57497,
+   "districts": 55,
+   "subDistricts": 445,
+   "sha256": "d453cb796cec59589a0f1ce71d149bd346ca61be47328eec5162343caa3a5a7a"
+  },
+  {
+   "code": "27",
+   "name": "Maharashtra",
+   "file": "Maharashtra-27.csv",
+   "records": 44929,
+   "districts": 35,
+   "subDistricts": 358,
+   "sha256": "c3f760a8ed2847e623c8777bcd906104ccd91eb1a72ad165a7661db7ccbbb82c"
+  },
+  {
+   "code": "14",
+   "name": "Manipur",
+   "file": "Manipur-14.csv",
+   "records": 3850,
+   "districts": 16,
+   "subDistricts": 65,
+   "sha256": "dc36a608d8af004400d59cefd3376d0f9a25cf20c92d069de20931043b3efc53"
+  },
+  {
+   "code": "17",
+   "name": "Meghalaya",
+   "file": "Meghalaya-17.csv",
+   "records": 7200,
+   "districts": 12,
+   "subDistricts": 56,
+   "sha256": "24b85e32658782bdb878e14e7d2ef15b0807e7790e2dc3f30f87111db5c7bcad"
+  },
+  {
+   "code": "15",
+   "name": "Mizoram",
+   "file": "Mizoram-15.csv",
+   "records": 887,
+   "districts": 11,
+   "subDistricts": 28,
+   "sha256": "6dae7cb64ed4929f4a1b3d6287e43a1ab049821334f6949f02ad08cd557f21b1"
+  },
+  {
+   "code": "13",
+   "name": "Nagaland",
+   "file": "Nagaland-13.csv",
+   "records": 1570,
+   "districts": 17,
+   "subDistricts": 120,
+   "sha256": "e47c85fc4cc23666585683dfdca2ef3c9156baa00aef777dd2b0b5cac5cd52ae"
+  },
+  {
+   "code": "21",
+   "name": "Odisha",
+   "file": "Odisha-21.csv",
+   "records": 51800,
+   "districts": 30,
+   "subDistricts": 317,
+   "sha256": "bfe129d2003afa3e479fb9c7f0353ddd9ab7f84fad55b71ceb9fe408f3deac7f"
+  },
+  {
+   "code": "34",
+   "name": "Puducherry",
+   "file": "Puducherry-34.csv",
+   "records": 129,
+   "districts": 2,
+   "subDistricts": 8,
+   "sha256": "6f2b82cbde26fa94479c8df000fa5dc8550b9d7d10715d3409c193f30effa5b4"
+  },
+  {
+   "code": "3",
+   "name": "Punjab",
+   "file": "Punjab-3.csv",
+   "records": 13014,
+   "districts": 23,
+   "subDistricts": 97,
+   "sha256": "fbe1a860c128f296a722db839134eae8b33d59a6c346d608afa55b58ed548d59"
+  },
+  {
+   "code": "8",
+   "name": "Rajasthan",
+   "file": "Rajasthan-8.csv",
+   "records": 52593,
+   "districts": 41,
+   "subDistricts": 425,
+   "sha256": "52ad472df199d3f22b309706dbcfd89c6998c16510f005624f2b02926dd1bb1b"
+  },
+  {
+   "code": "11",
+   "name": "Sikkim",
+   "file": "Sikkim-11.csv",
+   "records": 485,
+   "districts": 6,
+   "subDistricts": 19,
+   "sha256": "8d503f284b7bc99193e3991892a0c8d1f38584ab7347e8a5c0c0db4c0d8cd0a4"
+  },
+  {
+   "code": "33",
+   "name": "Tamil Nadu",
+   "file": "Tamil-Nadu-33.csv",
+   "records": 18681,
+   "districts": 38,
+   "subDistricts": 317,
+   "sha256": "1542a4debc0deeb48f505a6f10815e219aad79942d9e9564429b47f7b17f54ae"
+  },
+  {
+   "code": "36",
+   "name": "Telangana",
+   "file": "Telangana-36.csv",
+   "records": 11450,
+   "districts": 33,
+   "subDistricts": 621,
+   "sha256": "c96ac22e9e6973e37acf3137cea6362e85c02592e29f50b7df52640f54d5157d"
+  },
+  {
+   "code": "38",
+   "name": "The Dadra And Nagar Haveli And Daman And Diu",
+   "file": "The-Dadra-And-Nagar-Haveli-And-Daman-And-Diu-38.csv",
+   "records": 101,
+   "districts": 3,
+   "subDistricts": 3,
+   "sha256": "d97d3146eb81acaf61dbbf6864f05883b06e015000ed1222d688a52b9dd6a1fe"
+  },
+  {
+   "code": "16",
+   "name": "Tripura",
+   "file": "Tripura-16.csv",
+   "records": 898,
+   "districts": 8,
+   "subDistricts": 23,
+   "sha256": "f741486f3762c9c0f2d46a2a288f4e036c139a91e0183b21a33a16e007b69a45"
+  },
+  {
+   "code": "9",
+   "name": "Uttar Pradesh",
+   "file": "Uttar-Pradesh-9.csv",
+   "records": 110308,
+   "districts": 75,
+   "subDistricts": 350,
+   "sha256": "2991ca65595c6061d31c5d089c487b8dc64ab16c96d2e1a40a75cad124788971"
+  },
+  {
+   "code": "5",
+   "name": "Uttarakhand",
+   "file": "Uttarakhand-5.csv",
+   "records": 17343,
+   "districts": 13,
+   "subDistricts": 129,
+   "sha256": "55b342ae48cddbebf95260be0cad73c9fc8cdd1a95772e014ac6bfc0df9cb6b0"
+  },
+  {
+   "code": "19",
+   "name": "West Bengal",
+   "file": "West-Bengal-19.csv",
+   "records": 41005,
+   "districts": 22,
+   "subDistricts": 345,
+   "sha256": "634232baf87e6e9f5e40143a78e52614e9e0e7582bda7ecdf2c11c4ced6affe7"
+  }
+ ]
+}
